@@ -12,14 +12,14 @@ CSE student at Sonargaon University and a website developer building in public.
 
 Day 1 starts now: a 36-week plan, 2 hours every day, no zero days.
 
-1. Python & Math Foundations
-2. Data Analysis & Visualization
-3. Machine Learning
-4. Deep Learning
-5. NLP & Transformers
-6. Generative AI & LLMs
-7. MLOps & Deployment
-8. Portfolio, Projects & Career
+1. Python + GitHub
+2. Maths & Statistics
+3. Data Analysis + SQL
+4. Machine Learning
+5. Deep Learning
+6. GenAI & RAG
+7. AI Agents
+8. Shipping
 
 Follow the journey: [ai-engineer-roadmap-2027](https://github.com/sosriad14/ai-engineer-roadmap-2027)
 
