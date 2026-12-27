@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Md Riad 👋
 
-<!--
-**sosriad14/sosriad14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student at Sonargaon University and a website developer building in public.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **SIVORA** — live
+- **CardBD** — in progress
+- Websites and web experiences, from idea to launch
+
+## AI Engineer Roadmap 2027
+
+Day 1 starts now: a 36-week plan, 2 hours every day, no zero days.
+
+1. Python & Math Foundations
+2. Data Analysis & Visualization
+3. Machine Learning
+4. Deep Learning
+5. NLP & Transformers
+6. Generative AI & LLMs
+7. MLOps & Deployment
+8. Portfolio, Projects & Career
+
+Follow the journey: [ai-engineer-roadmap-2027](https://github.com/sosriad14/ai-engineer-roadmap-2027)
+
+## Currently
+
+- 🌱 Learning AI engineering step by step, in public
+- 🔭 Building SIVORA and CardBD
+- 💬 Ask me about website development and learning in public
